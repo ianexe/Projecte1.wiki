@@ -14,6 +14,6 @@
        - [Chun-li](Chun-li)
        - [Dhalshim](Dhalshim)  
        - [Guile](Guile)
-              -[Guile Movements](Guile Movements)
+              * [Guile Movements](Guile Movements)
     - [Mechanics](Mechanics)
     

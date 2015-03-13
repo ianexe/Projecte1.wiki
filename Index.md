@@ -1,4 +1,3 @@
-##Welcome to the Street Fighter II tribute wiki
 #Index
 - [Game Basics](Game Basics) 
     - Short description

@@ -15,5 +15,6 @@
        - [Dhalshim](Dhalshim)  
        - [Guile](Guile)
               * [Guile Movements](Guile Movements)
+              * [Guile Combos](Guile Combos)
     - [Mechanics](Mechanics)
     

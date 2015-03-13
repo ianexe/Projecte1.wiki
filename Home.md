@@ -1,1 +1,1 @@
-Welcome to the Projecte1 wiki!
+##Welcome to the Street Fighter II tribute wiki
